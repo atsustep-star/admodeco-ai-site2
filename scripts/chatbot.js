@@ -9,6 +9,8 @@ const steps = [
     { field: 'submit', message: 'ありがとうございます！ただいま送信しています…少々お待ちください。' }
 ];
 
+let currentStep = 0;
+let userData = {};
 let chatStarted = false;
 
 function toggleChat() {
