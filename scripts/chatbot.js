@@ -9,8 +9,7 @@ const steps = [
     { field: 'submit', message: 'ありがとうございます！ただいま送信しています…少々お待ちください。' }
 ];
 
-let currentStep = 0;
-let userData = {};
+let chatStarted = false;
 
 function toggleChat() {
     const window = document.getElementById('chatbot-window');
@@ -18,7 +17,10 @@ function toggleChat() {
         window.style.display = 'none';
     } else {
         window.style.display = 'flex';
-        if (currentStep === 0) startChat();
+        if (!chatStarted) {
+            startChat();
+            chatStarted = true;
+        }
     }
 }
 
