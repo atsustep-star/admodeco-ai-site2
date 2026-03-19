@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TITLE}} | 株式会社アドモデコド</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="../index.html"><img src="../assets/logo.png" alt="Admodeco AI Logo"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html#services">講座一覧</a></li>
+                    <li><a href="../index.html#usp">選ばれる理由</a></li>
+                    <li><a href="../index.html#contact" class="btn btn-primary" style="padding: 10px 25px; color: white;">相談予約</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 60px 20px;">
+        <h1 style="color: var(--primary-dark); font-size: 3rem; margin-bottom: 30px;">{{TITLE}}</h1>
+        <div style="background: var(--white); padding: 40px; border-radius: 24px; box-shadow: var(--shadow);">
+            <h2>講座の概要</h2>
+            <p style="font-size: 1.1rem; margin: 20px 0;">{{SUMMARY}}</p>
+            
+            <h2 style="margin-top: 40px;">主な学習内容</h2>
+            <ul style="margin: 20px 0 20px 40px;">
+                {{CURRICULUM}}
+            </ul>
+            
+            <h2 style="margin-top: 40px;">得られる成果</h2>
+            <p>{{OUTCOME}}</p>
+            
+            <div style="margin-top: 60px; text-align: center;">
+                <a href="../index.html#contact" class="btn btn-primary">この講座について相談する</a>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background: var(--accent); color: white; padding: 50px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2024 株式会社アドモデコド. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

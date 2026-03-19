@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社アドモデコド AI研修サービス | 公式ブランドサイト</title>
+    <meta name="description" content="AIを作業者から、最高のパートナーへ。企業の生産性を劇的に向上させる、実務直結のAI研修サービス。">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.png" alt="Admodeco AI Logo"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#services">サービス内容</a></li>
+                    <li><a href="#usp">選ばれる理由</a></li>
+                    <li><a href="#faqs">よくある質問</a></li>
+                    <li><a href="#contact" class="btn btn-primary" style="padding: 10px 25px; color: white;">無料相談予約</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+        <div class="hero-content">
+            <h1>AIを、<br><span style="color: var(--primary);">最高のパートナー</span>へ。</h1>
+            <p>明日、1時間の作業を5分に変える。<br>実務直結のシナリオ学習で、生成AIを使いこなす力を習得。</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn btn-primary">講座一覧を見る</a>
+                <a href="#usp" class="btn" style="color: var(--primary-dark);">詳細はこちら</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/main_visual.png" alt="AI Productivity">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container">
+        <div class="section-title">
+            <h2>研修プログラム</h2>
+            <p>実務領域に特化した4つの専門講座</p>
+        </div>
+        <div class="course-grid">
+            <div class="course-card">
+                <h3>ChatGPT基礎・プロンプトマスター</h3>
+                <p>構造的プロンプトの伝授。AIへの指示出し技術を劇的に向上させます。</p>
+                <a href="courses/prompt-master.html" class="btn" style="border: 1px solid var(--primary); color: var(--primary);">詳細を見る</a>
+            </div>
+            <div class="course-card">
+                <h3>ChatGPT画像生成基礎</h3>
+                <p>DALL-E 3を活用したデザイン内製化。著作権リスク管理もカバー。</p>
+                <a href="courses/image-gen.html" class="btn" style="border: 1px solid var(--primary); color: var(--primary);">詳細を見る</a>
+            </div>
+            <div class="course-card">
+                <h3>資料作成・プレゼン作成</h3>
+                <p>GeminiとGammaを連携。骨子作成からスライド生成までの自動化。</p>
+                <a href="courses/document-creation.html" class="btn" style="border: 1px solid var(--primary); color: var(--primary);">詳細を見る</a>
+            </div>
+            <div class="course-card">
+                <h3>AI×業務効率化 実践演習</h3>
+                <p>データ分析や営業メール作成など、6ドメインのハンズオン演習。</p>
+                <a href="courses/efficiency.html" class="btn" style="border: 1px solid var(--primary); color: var(--primary);">詳細を見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="usp" style="background-color: var(--white);">
+        <div class="container" style="text-align: center;">
+            <div class="section-title">
+                <h2>なぜアドモデコドが選ばれるのか</h2>
+            </div>
+            <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: var(--text-muted);">
+                私たちは、AIを単なるツールとしてではなく、ビジネスの「相棒」として機能させるためのメソッドを提供します。<br>
+                現場の生産性向上に直結する、徹底した実戦形式のカリキュラムが最大の特徴です。
+            </p>
+        </div>
+    </section>
+
+    <!-- Chatbot Window -->
+    <div id="chatbot-window">
+        <div class="chat-header">
+            <img src="assets/neko_kacho.png" alt="猫課長">
+            <span>猫課長（アドモデコド相談ボット）</span>
+        </div>
+        <div id="chat-body" class="chat-body" style="display: flex; flex-direction: column;">
+            <!-- Messages go here -->
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="メッセージを入力...">
+            <button onclick="handleSend()">送信</button>
+        </div>
+    </div>
+
+    <!-- Chatbot Trigger -->
+    <div id="chatbot-trigger" onclick="toggleChat()">
+        <img src="assets/neko_kacho.png" alt="猫課長">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="scripts/chatbot.js"></script>
+    <script>
+        (function(){
+            // emailjs.init("YOUR_PUBLIC_KEY"); // 公開時に設定が必要
+        })();
+    </script>
+
+    <!-- Footer -->
+    <footer style="background: var(--accent); color: white; padding: 50px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2024 株式会社アドモデコド. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
